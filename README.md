@@ -44,16 +44,41 @@ python task5_churn_prediction.py
 
 ```
 crz2/
-├── spark_setup.py              # инициализация SparkSession
+├── spark_setup.py
 ├── task1_feature_engineering.py
 ├── task2_linear_regression.py
 ├── task3_credit_approval.py
 ├── task4_cross_validation.py
 ├── task5_churn_prediction.py
-├── run_all.py                  # запуск всех заданий
+├── run_all.py
+├── screenshots/
 ├── requirements.txt
 └── README.md
 ```
+
+## Скриншоты (Windows 10)
+
+Вывод в консоли PowerShell, без верхней панели окна.
+
+### Задание 1 — признаки и масштабирование
+
+![Задание 1](screenshots/01_task1_features.png)
+
+### Задание 2 — линейная регрессия
+
+![Задание 2](screenshots/02_task2_regression.png)
+
+### Задание 3 — одобрение кредита
+
+![Задание 3](screenshots/03_task3_credit.png)
+
+### Задание 4 — Cross-Validation
+
+![Задание 4](screenshots/04_task4_cv.png)
+
+### Задание 5 — отток абонентов
+
+![Задание 5](screenshots/05_task5_churn.png)
 
 ## Кратко по заданиям
 
