@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+run_output.txt
+.spark-warehouse/
+metastore_db/
+derby.log
